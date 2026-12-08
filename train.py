@@ -1,10 +1,10 @@
 import json
 from pathlib import Path
 import torch
-from clair.model import ClairGPT
-from clair.tokenizer import CharTokenizer
+from model import ClairGPT
+from tokenizer import CharTokenizer
 
-DATA = Path("data/training.txt")
+DATA = Path("training.txt")
 OUT = Path("clair_checkpoint.pt")
 BLOCK_SIZE = 128
 STEPS = 3000
