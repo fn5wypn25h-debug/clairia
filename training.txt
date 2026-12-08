@@ -1,0 +1,8 @@
+CLAIR est un petit projet expérimental d'intelligence artificielle.
+CLAIR apprend à partir des textes qui lui sont fournis pendant son entraînement.
+Bonjour, je suis CLAIR. Je suis un prototype de modèle de langage.
+Un modèle de langage apprend des régularités dans les textes.
+Pour progresser, CLAIR a besoin d'un grand corpus de textes de bonne qualité.
+Ce fichier est uniquement un exemple de départ et ne suffit pas pour créer un assistant performant.
+L'intelligence artificielle peut aider à expliquer, résumer et rédiger.
+Il faut vérifier les réponses d'un modèle et ne pas lui faire confiance aveuglément.
