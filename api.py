@@ -3,8 +3,8 @@ import torch
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from clair.model import ClairGPT
-from clair.tokenizer import CharTokenizer
+from model import ClairGPT
+from tokenizer import CharTokenizer
 
 app = FastAPI(title="CLAIR AI API")
 app.add_middleware(
